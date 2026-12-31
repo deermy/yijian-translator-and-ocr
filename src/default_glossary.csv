@@ -1,0 +1,93 @@
+源语言,目标语言,原文,译文,是否翻译,区分大小写
+英文,中文,crossbar,交叉开关,是,否
+英文,中文,crosspoint,交叉点,是,否
+英文,中文,Clos network,Clos 网络,是,否
+英文,中文,token bucket,令牌桶,是,否
+英文,中文,leaky bucket,漏桶,是,否
+英文,中文,rate limiting,限流,是,否
+英文,中文,traffic shaping,流量整形,是,否
+英文,中文,traffic policing,流量监管,是,否
+英文,中文,backpressure,反压,是,否
+英文,中文,head-of-line blocking,队头阻塞,是,否
+英文,中文,virtual output queue,虚拟输出队列,是,否
+英文,中文,VOQ,VOQ,否,是
+英文,中文,TSN,TSN,否,是
+英文,中文,time-sensitive networking,时间敏感网络,是,否
+英文,中文,cut-through switching,直通交换,是,否
+英文,中文,store-and-forward,存储转发,是,否
+英文,中文,shared memory switch,共享内存交换机,是,否
+英文,中文,arbitration,仲裁,是,否
+英文,中文,round-robin,轮询,是,否
+英文,中文,weighted round-robin,加权轮询,是,否
+英文,中文,strict priority,严格优先级,是,否
+英文,中文,scheduler,调度器,是,否
+英文,中文,enqueue,入队,是,否
+英文,中文,dequeue,出队,是,否
+英文,中文,drop tail,尾丢弃,是,否
+英文,中文,random early detection,随机早期检测,是,否
+英文,中文,congestion management,拥塞管理,是,否
+英文,中文,congestion avoidance,拥塞避免,是,否
+英文,中文,flow control,流控,是,否
+英文,中文,credit-based flow control,基于信用的流控,是,否
+英文,中文,PFC,PFC,否,是
+英文,中文,ECN,ECN,否,是
+英文,中文,DCB,DCB,否,是
+英文,中文,ACL,ACL,否,是
+英文,中文,TCAM,TCAM,否,是
+英文,中文,SRAM,SRAM,否,是
+英文,中文,DRAM,DRAM,否,是
+英文,中文,FIFO,FIFO,否,是
+英文,中文,datapath,数据通路,是,否
+英文,中文,control plane,控制面,是,否
+英文,中文,data plane,数据面,是,否
+英文,中文,forwarding plane,转发面,是,否
+英文,中文,packet buffer,报文缓存,是,否
+英文,中文,packet header,报文头,是,否
+英文,中文,payload,载荷,是,否
+英文,中文,encapsulation,封装,是,否
+英文,中文,decapsulation,解封装,是,否
+英文,中文,VXLAN,VXLAN,否,是
+英文,中文,VLAN,VLAN,否,是
+英文,中文,MPLS,MPLS,否,是
+英文,中文,ECMP,ECMP,否,是
+英文,中文,LAG,LAG,否,是
+英文,中文,LACP,LACP,否,是
+英文,中文,STP,STP,否,是
+英文,中文,QoS,QoS,否,是
+英文,中文,CoS,CoS,否,是
+英文,中文,DSCP,DSCP,否,是
+英文,中文,MTU,MTU,否,是
+英文,中文,CRC,CRC,否,是
+英文,中文,FCS,FCS,否,是
+英文,中文,MAC,MAC,否,是
+英文,中文,PHY,PHY,否,是
+英文,中文,SerDes,SerDes,否,是
+英文,中文,SGMII,SGMII,否,是
+英文,中文,RGMII,RGMII,否,是
+英文,中文,AXI,AXI,否,是
+英文,中文,APB,APB,否,是
+英文,中文,AHB,AHB,否,是
+英文,中文,CSR,CSR,否,是
+英文,中文,RTL,RTL,否,是
+英文,中文,ASIC,ASIC,否,是
+英文,中文,FPGA,FPGA,否,是
+英文,中文,SoC,SoC,否,是
+英文,中文,DMA,DMA,否,是
+英文,中文,FSM,FSM,否,是
+英文,中文,CDC,CDC,否,是
+英文,中文,clock domain crossing,跨时钟域,是,否
+英文,中文,reset domain,复位域,是,否
+英文,中文,synthesis,综合,是,否
+英文,中文,timing closure,时序收敛,是,否
+英文,中文,pipeline,流水线,是,否
+英文,中文,throughput,吞吐量,是,否
+英文,中文,latency,时延,是,否
+英文,中文,jitter,抖动,是,否
+英文,中文,line rate,线速,是,否
+英文,中文,full-duplex,全双工,是,否
+英文,中文,unicast,单播,是,否
+英文,中文,multicast,组播,是,否
+英文,中文,broadcast,广播,是,否
+英文,中文,register map,寄存器映射,是,否
+英文,中文,interrupt,中断,是,否
+英文,中文,datasheet,数据手册,是,否

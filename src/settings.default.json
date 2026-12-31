@@ -1,0 +1,16 @@
+{
+  "auto_select_mode": "icon",
+  "engine": "openai",
+  "fallback_to_free": true,
+  "glossary_path": "",
+  "hotkey": "Alt+D",
+  "ocr_hotkey": "Alt+S",
+  "ocr_engine": "offline",
+  "winrt_ocr_lang": "zh-Hans-CN",
+  "ocr_auto_translate": false,
+  "openai_api_key": "",
+  "openai_base_url": "示例：https://api.openai.com/v1",
+  "openai_model": "",
+  "timeout_sec": 25,
+  "debug_log": false
+}

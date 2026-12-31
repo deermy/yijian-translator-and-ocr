@@ -1,0 +1,22 @@
+# Local runtime config (may contain encrypted or plaintext API keys)
+settings.json
+src/settings.json
+*.corrupt.bak
+*.tmp
+yijian.log*
+
+# Build outputs & packaged binaries
+dist/
+build/
+release/
+src/build/
+_internal/
+*.exe
+*.zip
+
+# Python cache & venv
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/

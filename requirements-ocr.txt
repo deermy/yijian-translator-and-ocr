@@ -1,0 +1,2 @@
+# Optional offline OCR engine (adds ~80-100 MB when bundled)
+rapidocr-onnxruntime>=1.4
