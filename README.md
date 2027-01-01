@@ -35,9 +35,11 @@
 ## 快速开始
 
 ### 方式一：绿色便携版（推荐）
-1. 解压 `release\v1.0.0\译笺_v1.0.0.zip` 到任意目录（请保留同级 `_internal\` 文件夹）。
+1. 前往 [Releases](https://github.com/deermy/yijian-translator-and-ocr/releases/latest) 下载 `YiJian-yijian-translator-and-ocr-v1.0.0-win-x64.zip`，解压到任意目录（请保留同级 `_internal\` 文件夹）。
 2. 双击 **`译笺.exe`** 启动，软件会常驻右下角系统托盘（朱砂方印「**译**」）。
 3. 升级时**直接覆盖解压**即可——压缩包内不包含 `settings.json`，不会覆盖你的已有配置。
+
+> 若遇 Windows SmartScreen 拦截提示，点击「更多信息 → 仍要运行」；若解压后无法启动，可右键 `.zip`「属性 → 勾选解除锁定」后再解压。
 
 ### 方式二：源码运行
 ```powershell
