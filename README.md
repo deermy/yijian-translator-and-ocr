@@ -34,12 +34,12 @@
 
 ## 快速开始
 
-### 方式一：绿色便携版（推荐）
-1. 前往 [Releases](https://github.com/deermy/yijian-translator-and-ocr/releases/latest) 下载 `YiJian-yijian-translator-and-ocr-v1.0.0-win-x64.zip`，解压到任意目录（请保留同级 `_internal\` 文件夹）。
-2. 双击 **`译笺.exe`** 启动，软件会常驻右下角系统托盘（朱砂方印「**译**」）。
-3. 升级时**直接覆盖解压**即可——压缩包内不包含 `settings.json`，不会覆盖你的已有配置。
+### 方式一：Windows 安装包 / 绿色便携版（推荐）
+前往 [Releases](https://github.com/deermy/yijian-translator-and-ocr/releases/latest) 下载：
+- **安装包（推荐）**：`YiJian-yijian-translator-and-ocr-v1.0.0-win-x64-Setup.exe`（免管理员权限，自动创建快捷方式与卸载项，可选开机自启，覆盖安装不覆盖 `settings.json`）
+- **便携版**：`YiJian-yijian-translator-and-ocr-v1.0.0-win-x64.zip`（解压到任意目录，保留同级 `_internal\` 文件夹，双击 **`译笺.exe`** 启动；升级直接覆盖解压即可）
 
-> 若遇 Windows SmartScreen 拦截提示，点击「更多信息 → 仍要运行」；若解压后无法启动，可右键 `.zip`「属性 → 勾选解除锁定」后再解压。
+> 若遇 Windows SmartScreen 拦截提示，点击「更多信息 → 仍要运行」；使用便携版 `.zip` 若无法启动，可右键 `.zip`「属性 → 勾选解除锁定」后再解压。
 
 ### 方式二：源码运行
 ```powershell
